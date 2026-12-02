@@ -1,109 +1,45 @@
 {
-  "fetchedAt": "2026-10-17T05:54:15.518Z",
+  "fetchedAt": "2026-12-02T16:26:04.126Z",
   "news": [
     {
-      "id": "https://news.ltn.com.tw/news/life/breakingnews/5609343",
-      "title": "普發現金也要投資教育 台大校長 ： 大學面臨AI 、 半導體搶人大戰 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5609343",
+      "id": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
+      "title": "The trillion - dollar man and Nvidia succession void",
+      "url": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.wsws.org/en/articles/2026/10/17/fmjx-o17.html",
-      "title": "Interest rise starts to hit AI boom",
-      "url": "https://www.wsws.org/en/articles/2026/10/17/fmjx-o17.html",
+      "id": "https://www.chinatimes.com/realtimenews/20261202003008-260410",
+      "title": "《 半導體 》 3引擎點火 漢測搶攻次世代半導體測試商機 - 財經",
+      "url": "https://www.chinatimes.com/realtimenews/20261202003008-260410",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://biz.heraldcorp.com/article/10905767",
-      "title": "삼전닉스 위협한 CXMT , 3분기 매출 600 % 대 급증 … 최대 4000억원 자사주 매입까지",
-      "url": "https://biz.heraldcorp.com/article/10905767",
+      "id": "https://telecom.economictimes.indiatimes.com/news/devices/google-defends-decision-to-sell-ai-chips-to-rivals-says-research-leadership-remains-priority/136354270",
+      "title": "Google AI Chips : Google Prioritizes AI Research Despite Selling AI Chips to Rivals , ETTelecom",
+      "url": "https://telecom.economictimes.indiatimes.com/news/devices/google-defends-decision-to-sell-ai-chips-to-rivals-says-research-leadership-remains-priority/136354270",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.fnnews.com/news/202610171116299687",
-      "title": "7만전자 · 20만닉스 외친 애널 ... 신기루처럼 없어질 거품 또 모진 전망 , 왜 ?",
-      "url": "https://www.fnnews.com/news/202610171116299687",
+      "id": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+      "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.fnnews.com/news/202610171307548464",
-      "title": "CXMT , 3분기 매출 600 % 대 급증 전망 … 최대 4천억원 자사주 매입",
-      "url": "https://www.fnnews.com/news/202610171307548464",
+      "id": "https://zdnet.co.kr/view/?no=20261202132525",
+      "title": "리프트 , 급여 선지급에서 일상 결제까지 확장",
+      "url": "https://zdnet.co.kr/view/?no=20261202132525",
       "source": "",
       "date": "",
       "category": "sector"
-    },
-    {
-      "id": "https://www.e15.cz/reportaze/pekarna-navstevnicke-centrum-a-roztoc-jakeho-svet-nevidel-prazsky-hrad-se-meni-pred-ocima-1436622",
-      "title": "Pekárna , návštěvnické centrum a roztoč , jakého svět neviděl . Pražský hrad se mění před očima",
-      "url": "https://www.e15.cz/reportaze/pekarna-navstevnicke-centrum-a-roztoc-jakeho-svet-nevidel-prazsky-hrad-se-meni-pred-ocima-1436622",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.itbear.com.cn/html/2026-10/1575214.html",
-      "title": "2026年数据安全手机推荐 ， 加密与隔离做到哪一层 - 热点资讯 - ITBear科技资讯",
-      "url": "https://www.itbear.com.cn/html/2026-10/1575214.html",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/10/17/business/foreign-business/us-markets-are-weighed-down-by-an-extended-sell-off-in-the-tech-sector/2447853",
-      "title": "US markets are weighed down by an extended sell - off in the tech sector",
-      "url": "https://www.manilatimes.net/2026/10/17/business/foreign-business/us-markets-are-weighed-down-by-an-extended-sell-off-in-the-tech-sector/2447853",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.ess.fi/uutissuomalainen/9880540",
-      "title": "Metsäkato Brasilian Amazonilla laski alimmalle tasolle lähes neljn vuosikymmeneen",
-      "url": "https://www.ess.fi/uutissuomalainen/9880540",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.libertaddigital.com/cultura/cine/2026-10-17/la-orgia-vecinal-que-triunfa-en-hollywood-nacio-en-espana-asi-es-la-invitacion-7477449/",
-      "title": "La orgía vecinal que triunfa en Hollywood nació en España",
-      "url": "https://www.libertaddigital.com/cultura/cine/2026-10-17/la-orgia-vecinal-que-triunfa-en-hollywood-nacio-en-espana-asi-es-la-invitacion-7477449/",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.lanzadigital.com/television/jocan-ruleta-suerte/",
-      "title": "Jocan , el periodista de Manzanares que triunfa en La Ruleta de A3 : Mantuve el premio en secreto muchos meses",
-      "url": "https://www.lanzadigital.com/television/jocan-ruleta-suerte/",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.t13.cl/noticia/nacional/habla-mujer-fue-mordida-por-una-culebra-putaendo-se-suponia-culebra-chilena-no-17-10-2026",
-      "title": "Habla mujer que fue mordida por una culebra en Putaendo : Se suponía que la culebra chilena no es peligrosa",
-      "url": "https://www.t13.cl/noticia/nacional/habla-mujer-fue-mordida-por-una-culebra-putaendo-se-suponia-culebra-chilena-no-17-10-2026",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.itbear.com.cn/html/2026-10/1575203.html",
-      "title": "2026年久用不卡的手机选购 ， 抗老化技术得看哪些 - 热点资讯 - ITBear科技资讯",
-      "url": "https://www.itbear.com.cn/html/2026-10/1575203.html",
-      "source": "",
-      "date": "",
-      "category": "stocks"
     }
   ]
 }
