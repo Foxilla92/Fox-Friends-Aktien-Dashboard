@@ -1,45 +1,109 @@
 {
-  "fetchedAt": "2026-12-02T16:26:04.126Z",
+  "fetchedAt": "2026-12-06T17:43:28.856Z",
   "news": [
     {
-      "id": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
-      "title": "The trillion - dollar man and Nvidia succession void",
-      "url": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
+      "id": "https://www.thehindu.com/news/national/karnataka/tech-industry-captains-call-for-focused-growth-for-mysuru/article71781534.ece",
+      "title": "Tech industry captains call for focused growth for Mysuru",
+      "url": "https://www.thehindu.com/news/national/karnataka/tech-industry-captains-call-for-focused-growth-for-mysuru/article71781534.ece",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.chinatimes.com/realtimenews/20261202003008-260410",
-      "title": "《 半導體 》 3引擎點火 漢測搶攻次世代半導體測試商機 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261202003008-260410",
+      "id": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://telecom.economictimes.indiatimes.com/news/devices/google-defends-decision-to-sell-ai-chips-to-rivals-says-research-leadership-remains-priority/136354270",
-      "title": "Google AI Chips : Google Prioritizes AI Research Despite Selling AI Chips to Rivals , ETTelecom",
-      "url": "https://telecom.economictimes.indiatimes.com/news/devices/google-defends-decision-to-sell-ai-chips-to-rivals-says-research-leadership-remains-priority/136354270",
+      "id": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
-      "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+      "id": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/",
+      "title": "Market Sell - Off : 2 AI Memory Stocks to Buy Hand Over Fist",
+      "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://zdnet.co.kr/view/?no=20261202132525",
-      "title": "리프트 , 급여 선지급에서 일상 결제까지 확장",
-      "url": "https://zdnet.co.kr/view/?no=20261202132525",
+      "id": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
+      "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+      "url": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
       "source": "",
       "date": "",
       "category": "sector"
+    },
+    {
+      "id": "https://www.derbytelegraph.co.uk/whats-on/shopping/libernovo-chair-sale-gaming-office-11265513",
+      "title": "Worth every penny gaming and office chair now £250 off that improves life",
+      "url": "https://www.derbytelegraph.co.uk/whats-on/shopping/libernovo-chair-sale-gaming-office-11265513",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://news.china.com/socialgd/10000169/20261206/50009449.html",
+      "title": "比特币暴跌是AI惹的祸吗 市场恐慌引发踩踏 _ 新闻频道 _ 中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261206/50009449.html",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "http://fax.al/news/49127853/pdk-to-take-part-in-march-for-nasim-haradinaj-vlora-citaku-announces",
+      "title": "PDK to take part in march for Nasim Haradinaj , Vlora Çitaku announces",
+      "url": "http://fax.al/news/49127853/pdk-to-take-part-in-march-for-nasim-haradinaj-vlora-citaku-announces",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://www.hartvannederland.nl/buitenlands-nieuws/overig/artikelen/amazone-nederlands-cruiseschip-vast-reddingspogingen-vooralsnog-mislukt",
+      "title": "Nederlands cruiseschip vast in Amazone , reddingspogingen vooralsnog mislukt",
+      "url": "https://www.hartvannederland.nl/buitenlands-nieuws/overig/artikelen/amazone-nederlands-cruiseschip-vast-reddingspogingen-vooralsnog-mislukt",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://gamerant.com/spyro-realm-beyond-game-awards-2026-update-pre-orders-leak/",
+      "title": "Spyro : A Realm Beyond Gets Encouraging Update from Famous Leaker",
+      "url": "https://gamerant.com/spyro-realm-beyond-game-awards-2026-update-pre-orders-leak/",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://www.celebdirtylaundry.com/2026/beyond-the-gates-spoilers-week-of-december-7-11-dani-dumps-andre-heather-takes-off/",
+      "title": "Beyond the Gates Spoilers Week of December 7 - 11 : Dani Dumps Andre – Heather Takes Off",
+      "url": "https://www.celebdirtylaundry.com/2026/beyond-the-gates-spoilers-week-of-december-7-11-dani-dumps-andre-heather-takes-off/",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+      "source": "",
+      "date": "",
+      "category": "stocks"
+    },
+    {
+      "id": "https://www.halsteadgazette.co.uk/news/national/26792602.extending-bbc-licence-fee-streamers-not-comparable-poll-tax---reynolds/",
+      "title": "Extending BBC licence fee to streamers is not comparable to poll tax – Reynolds",
+      "url": "https://www.halsteadgazette.co.uk/news/national/26792602.extending-bbc-licence-fee-streamers-not-comparable-poll-tax---reynolds/",
+      "source": "",
+      "date": "",
+      "category": "stocks"
     }
   ]
 }
