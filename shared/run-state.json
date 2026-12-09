@@ -1,8 +1,9 @@
 {
-  "running": true,
-  "owner": "Automatik",
-  "mode": "automatic",
-  "startedAt": "2026-12-09T15:45:20.831Z",
-  "expiresAt": "2026-12-09T16:05:20.831Z",
-  "lastAutomaticAt": "2026-12-09T15:35:50.698Z"
+  "running": false,
+  "owner": "",
+  "mode": "",
+  "startedAt": null,
+  "expiresAt": null,
+  "lastAutomaticAt": "2026-12-09T15:50:38.190Z",
+  "lastCompletedBy": "Automatik"
 }
