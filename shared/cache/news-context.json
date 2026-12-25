@@ -1,101 +1,45 @@
 {
-  "fetchedAt": "2026-12-12T18:34:52.229Z",
+  "fetchedAt": "2026-12-25T03:58:25.390Z",
   "news": [
     {
-      "id": "https://navbharattimes.indiatimes.com/world/nepal/us-envoy-megan-bouldin-meet-balen-shah-minister-nepal-laws-favour-china-companies/articleshow/136674911.cms",
-      "title": "नेपाल के कानून चीन के पक्ष में झुके , अमेरिकी दूत की बालेन शाह के मंत्री से मुलाकात , बताई चिंता",
-      "url": "https://navbharattimes.indiatimes.com/world/nepal/us-envoy-megan-bouldin-meet-balen-shah-minister-nepal-laws-favour-china-companies/articleshow/136674911.cms",
+      "id": "https://www.thedailystar.net/news/technology/news/openai-set-relaunch-ai-model-whose-agents-got-married-4368741",
+      "title": "OpenAI set to relaunch AI model whose agents got married",
+      "url": "https://www.thedailystar.net/news/technology/news/openai-set-relaunch-ai-model-whose-agents-got-married-4368741",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://baomoi.com/thuc-day-va-lam-sau-sac-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-hoa-ky-c56736329.epi",
-      "title": "Thúc đẩy và làm sâu sắc quan hệ Đối tác Chiến lược Toàn diện Việt Nam - Hoa Kỳ",
-      "url": "https://baomoi.com/thuc-day-va-lam-sau-sac-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-hoa-ky-c56736329.epi",
+      "id": "http://www.parisguardian.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
+      "title": "Gujarat CM Bhupendra Patel inaugurates Industrial Expo - 2026",
+      "url": "http://www.parisguardian.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.etoday.co.kr/news/view/2659961",
-      "title": "[ 주간증시전망 ] 美 · 中 정상회담 · PPI 주목 … 다음주 코스피 5000~5900선 전망",
-      "url": "https://www.etoday.co.kr/news/view/2659961",
+      "id": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+      "title": "China urges US to uphold stable economic , trade ties",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
-      "title": "US to impose export controls on quantum computing technology",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
+      "id": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
       "source": "",
       "date": "",
       "category": "sector"
     },
     {
-      "id": "https://www.zazoom.it/2026-12-12/la-pelle-in-montagna-ha-bisogno-di-attenzioni-in-piu-a-causa-di-neve-freddo-pungente-rifrazione-dei-raggi-tre-prodotti-da-avere-nel-beauty-case/20046633/",
-      "title": "La pelle in montagna ha bisogno di attenzioni in più a causa di neve freddo pungente rifrazione dei raggi Tre prodotti da avere nel beauty case",
-      "url": "https://www.zazoom.it/2026-12-12/la-pelle-in-montagna-ha-bisogno-di-attenzioni-in-piu-a-causa-di-neve-freddo-pungente-rifrazione-dei-raggi-tre-prodotti-da-avere-nel-beauty-case/20046633/",
+      "id": "https://www.wellandtribune.ca/news/ontario/toyota-reduces-shifts-at-cambridge-plant-amid-chip-shortage/article_002c2975-b296-59fa-9481-ae8bff95d8d7.html",
+      "title": "Toyota reduces shifts at Cambridge plant amid chip shortage",
+      "url": "https://www.wellandtribune.ca/news/ontario/toyota-reduces-shifts-at-cambridge-plant-amid-chip-shortage/article_002c2975-b296-59fa-9481-ae8bff95d8d7.html",
       "source": "",
       "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.dailyrecord.co.uk/lifestyle/stylish-50-heated-gilet-perfect-37956637",
-      "title": "Stylish £50 heated gilet is perfect for keeping warm during cold weather",
-      "url": "https://www.dailyrecord.co.uk/lifestyle/stylish-50-heated-gilet-perfect-37956637",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.irishtimes.com/business/2026/12/12/colette-kress-paid-77000-an-hour-for-11-day-stint-as-nvidia-boss/",
-      "title": "Colette Kress was paid $77 , 000 an hour for 11 - day stint as Nvidia boss",
-      "url": "https://www.irishtimes.com/business/2026/12/12/colette-kress-paid-77000-an-hour-for-11-day-stint-as-nvidia-boss/",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.nextgov.com/cybersecurity/2026/12/national-park-service-faces-active-security-incident-and-orders-password-reset/417751/",
-      "title": "National Park Service faces active security incident and orders password reset",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/national-park-service-faces-active-security-incident-and-orders-password-reset/417751/",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://www.etoday.co.kr/news/view/2660010",
-      "title": "뉴욕증시 , 기술주 반등 · 에너지주 급락에 혼조⋯나스닥 1 . 1 % ↑ [ 종합 ]",
-      "url": "https://www.etoday.co.kr/news/view/2660010",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvpsv4551595.shtml",
-      "title": "手机芯片越卖越贵 ！ 机构预计今年全球手机SoC出货量降20 %",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvpsv4551595.shtml",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "https://lake1023.iheart.com/content/2026-12-11-justin-timberlake-finally-speaks-out-on-britney-spears-memoir/",
-      "title": "Justin Timberlake Finally Speaks Out On Britney Spear Memoir",
-      "url": "https://lake1023.iheart.com/content/2026-12-11-justin-timberlake-finally-speaks-out-on-britney-spears-memoir/",
-      "source": "",
-      "date": "",
-      "category": "stocks"
-    },
-    {
-      "id": "http://www.cfi.net.cn/p20261212000236.html",
-      "title": "很不寻常 ！ 盖茨批特朗普插手英伟达董事会 ， 指黄仁勋并非不可替代 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261212000236.html",
-      "source": "",
-      "date": "",
-      "category": "stocks"
+      "category": "sector"
     }
   ]
 }
