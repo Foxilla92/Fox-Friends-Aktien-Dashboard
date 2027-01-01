@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedBy": "Automatik",
-  "updatedAt": "2027-01-01T14:36:08.207Z",
+  "updatedAt": "2027-01-01T14:50:37.662Z",
   "apiUsageDate": "2027-01-01",
-  "apiCreditsToday": 38,
-  "lastRunCredits": 38,
+  "apiCreditsToday": 62,
+  "lastRunCredits": 24,
   "interval": "1h",
   "marketBenchmark": "SPY",
   "sectorBenchmark": "SOXX",
